@@ -1,0 +1,423 @@
+{
+ "CATS": [
+  {
+   "id": "capelli",
+   "e": "💈",
+   "it": "Capelli",
+   "en": "Hair",
+   "items": [
+    [
+     "Taglio Uomo",
+     "Men's haircut",
+     18,
+     "30 min",
+     0,
+     0
+    ],
+    [
+     "Taglio e Shampoo Uomo",
+     "Haircut & shampoo",
+     20,
+     "40 min",
+     0,
+     0
+    ],
+    [
+     "Taglio Uomo solo macchinetta",
+     "Clipper-only haircut",
+     12,
+     "20 min",
+     0,
+     0
+    ],
+    [
+     "Taglio Uomo + lavaggio + Styling",
+     "Haircut + wash + styling",
+     20,
+     "30 min",
+     0,
+     0
+    ],
+    [
+     "Line up / contorni",
+     "Line-up / edging",
+     7,
+     "20 min",
+     0,
+     0
+    ],
+    [
+     "Lavaggio Capelli",
+     "Hair wash",
+     5,
+     "5 min",
+     0,
+     0
+    ],
+    [
+     "Hair Tattoo (a partire da)",
+     "Hair tattoo (from)",
+     5,
+     "30 min",
+     0,
+     0
+    ],
+    [
+     "Massaggio Cuoio Capelluto",
+     "Scalp massage",
+     5,
+     "10 min",
+     0,
+     0
+    ],
+    [
+     "Trattamento Anticaduta",
+     "Anti-hair-loss treatment",
+     10,
+     "15 min",
+     0,
+     0
+    ],
+    [
+     "Taglio Uomo promo studenti",
+     "Student promo haircut",
+     15,
+     "30 min",
+     0,
+     1
+    ],
+    [
+     "Taglio Uomo promo lavoratori",
+     "Workers promo haircut",
+     15,
+     "30 min",
+     0,
+     1
+    ],
+    [
+     "Taglio Uomo con macchinetta promo lavoratori",
+     "Clipper haircut, workers promo",
+     10,
+     "20 min",
+     0,
+     1
+    ],
+    [
+     "Taglio Uomo + lavaggio + styling promo lavoratori",
+     "Haircut + wash + styling, workers promo",
+     20,
+     "30 min",
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "barba",
+   "e": "🧔",
+   "it": "Barba",
+   "en": "Beard",
+   "items": [
+    [
+     "Barba",
+     "Beard",
+     10,
+     "20 min",
+     0,
+     0
+    ],
+    [
+     "Regolazione Barba",
+     "Beard trim",
+     10,
+     "20 min",
+     0,
+     0
+    ],
+    [
+     "Rasatura Barba completa rasoio",
+     "Full razor beard shave",
+     15,
+     "20 min",
+     0,
+     0
+    ],
+    [
+     "Rasatura Barba con panno caldo (hot towel)",
+     "Hot towel beard shave",
+     15,
+     "20 min",
+     0,
+     0
+    ],
+    [
+     "Tintura Barba",
+     "Beard dye",
+     12,
+     "20 min",
+     0,
+     0
+    ],
+    [
+     "Colore Barba",
+     "Beard color",
+     10,
+     "20 min",
+     0,
+     0
+    ],
+    [
+     "Trattamento Barba (olio + cura)",
+     "Beard treatment (oil + care)",
+     5,
+     "30 min",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "combo",
+   "e": "✂️",
+   "it": "Capelli + Barba",
+   "en": "Hair + Beard",
+   "items": [
+    [
+     "Taglio e Barba",
+     "Haircut & beard",
+     25,
+     "45 min",
+     28,
+     1
+    ],
+    [
+     "Taglio Uomo + Barba",
+     "Haircut + beard",
+     28,
+     "45 min",
+     0,
+     0
+    ],
+    [
+     "Taglio Uomo + Shampoo + Barba",
+     "Haircut + shampoo + beard",
+     30,
+     "45 min",
+     0,
+     0
+    ],
+    [
+     "Taglio Uomo + rasatura panno caldo",
+     "Haircut + hot towel shave",
+     30,
+     "30 min",
+     0,
+     0
+    ],
+    [
+     "Taglio Uomo + barba + trattamento viso",
+     "Haircut + beard + facial treatment",
+     40,
+     "1 ora",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "bambini",
+   "e": "👦",
+   "it": "Bambini e Ragazzi",
+   "en": "Kids & Teens",
+   "items": [
+    [
+     "Taglio Bambino (fino a 12 anni)",
+     "Child haircut (up to 12)",
+     15,
+     "30 min",
+     0,
+     0
+    ],
+    [
+     "Taglio Ragazzi (13-17 anni)",
+     "Teen haircut (13-17)",
+     15,
+     "30 min",
+     0,
+     0
+    ],
+    [
+     "Taglio Uomo + Taglio Bambino",
+     "Man's + child's haircut",
+     30,
+     "45 min",
+     0,
+     0
+    ],
+    [
+     "Taglio Uomo + shampoo + taglio bambino",
+     "Haircut + shampoo + child's haircut",
+     35,
+     "50 min",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "viso",
+   "e": "✨",
+   "it": "Trattamenti Viso",
+   "en": "Facial Treatments",
+   "items": [
+    [
+     "Pulizia Viso",
+     "Facial cleansing",
+     18,
+     "25 min",
+     0,
+     0
+    ],
+    [
+     "Maschera Viso",
+     "Face mask",
+     10,
+     "15 min",
+     0,
+     0
+    ],
+    [
+     "Rimozione Punti Neri",
+     "Blackhead removal",
+     8,
+     "10 min",
+     0,
+     0
+    ],
+    [
+     "Scrub Viso",
+     "Face scrub",
+     10,
+     "20 min",
+     0,
+     0
+    ],
+    [
+     "Vapore viso",
+     "Facial steam",
+     8,
+     "10 min",
+     0,
+     0
+    ],
+    [
+     "Hydrafacial 7 in 1 (pulizia profonda + ossigeno + idratazione)",
+     "Hydrafacial 7-in-1 (deep cleansing + oxygen + hydration)",
+     30,
+     "30 min",
+     0,
+     0
+    ],
+    [
+     "Trattamento Viso all'ossigeno",
+     "Oxygen facial",
+     20,
+     "30 min",
+     0,
+     0
+    ],
+    [
+     "Skin Care professionale completo",
+     "Complete professional skin care",
+     25,
+     "30 min",
+     0,
+     0
+    ],
+    [
+     "Trattamento Anti-Age / Rigenerante",
+     "Anti-age / regenerating treatment",
+     30,
+     "30 min",
+     0,
+     0
+    ],
+    [
+     "Pulizia Viso + Hydrafacial",
+     "Facial cleansing + Hydrafacial",
+     30,
+     "30 min",
+     38,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "extra",
+   "e": "🌿",
+   "it": "Epilazione",
+   "en": "Waxing & Threading",
+   "items": [
+    [
+     "Epilazione con Filo Sopracciglia",
+     "Eyebrow threading",
+     5,
+     "10 min",
+     0,
+     0
+    ],
+    [
+     "Ceretta Naso/Orecchie",
+     "Nose/ear wax",
+     8,
+     "15 min",
+     0,
+     0
+    ]
+   ]
+  }
+ ],
+ "ARN": {
+  "Taglio Uomo": "قصة شعر رجالي",
+  "Taglio e Shampoo Uomo": "قصة وشامبو",
+  "Taglio Uomo solo macchinetta": "قصة بالماكينة فقط",
+  "Taglio Uomo + lavaggio + Styling": "قصة + غسيل + تصفيف",
+  "Line up / contorni": "تحديد الحواف (Line up)",
+  "Lavaggio Capelli": "غسيل الشعر",
+  "Hair Tattoo (a partire da)": "تاتو الشعر (ابتداءً من)",
+  "Massaggio Cuoio Capelluto": "مساج فروة الرأس",
+  "Trattamento Anticaduta": "علاج تساقط الشعر",
+  "Taglio Uomo promo studenti": "قصة شعر، عرض الطلاب",
+  "Taglio Uomo promo lavoratori": "قصة شعر، عرض العاملين",
+  "Taglio Uomo con macchinetta promo lavoratori": "قصة بالماكينة، عرض العاملين",
+  "Taglio Uomo + lavaggio + styling promo lavoratori": "قصة + غسيل + تصفيف، عرض العاملين",
+  "Barba": "لحية",
+  "Regolazione Barba": "تهذيب اللحية",
+  "Rasatura Barba completa rasoio": "حلاقة لحية كاملة بالموس",
+  "Rasatura Barba con panno caldo (hot towel)": "حلاقة لحية بالمنشفة الساخنة",
+  "Tintura Barba": "صبغ اللحية",
+  "Colore Barba": "تلوين اللحية",
+  "Trattamento Barba (olio + cura)": "علاج اللحية (زيت + عناية)",
+  "Taglio e Barba": "قصة شعر ولحية",
+  "Taglio Uomo + Barba": "قصة شعر + لحية",
+  "Taglio Uomo + Shampoo + Barba": "قصة + شامبو + لحية",
+  "Taglio Uomo + rasatura panno caldo": "قصة + حلاقة بالمنشفة الساخنة",
+  "Taglio Uomo + barba + trattamento viso": "قصة + لحية + علاج الوجه",
+  "Taglio Bambino (fino a 12 anni)": "قصة أطفال (حتى 12 سنة)",
+  "Taglio Ragazzi (13-17 anni)": "قصة مراهقين (13-17 سنة)",
+  "Taglio Uomo + Taglio Bambino": "قصة رجالي + قصة طفل",
+  "Taglio Uomo + shampoo + taglio bambino": "قصة رجالي + شامبو + قصة طفل",
+  "Pulizia Viso": "تنظيف الوجه",
+  "Maschera Viso": "ماسك الوجه",
+  "Rimozione Punti Neri": "إزالة الرؤوس السوداء",
+  "Scrub Viso": "مقشر الوجه",
+  "Vapore viso": "بخار الوجه",
+  "Hydrafacial 7 in 1 (pulizia profonda + ossigeno + idratazione)": "هيدرافيشال 7 في 1 (تنظيف عميق + أكسجين + ترطيب)",
+  "Trattamento Viso all'ossigeno": "علاج الوجه بالأكسجين",
+  "Skin Care professionale completo": "عناية متكاملة بالبشرة",
+  "Trattamento Anti-Age / Rigenerante": "علاج مضاد للشيخوخة وتجديد",
+  "Pulizia Viso + Hydrafacial": "تنظيف الوجه + هيدرافيشال",
+  "Epilazione con Filo Sopracciglia": "تهذيب الحواجب بالخيط",
+  "Ceretta Naso/Orecchie": "شمع الأنف والأذن"
+ }
+}
